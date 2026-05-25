@@ -59,7 +59,6 @@
   }
 }
 
-/* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -74,17 +73,14 @@
   @apply bg-muted-foreground/40;
 }
 
-/* Glass effect utility */
 .glass {
   @apply bg-card/80 backdrop-blur-xl border border-border/50;
 }
 
-/* Smooth transitions */
 .transition-smooth {
   @apply transition-all duration-200 ease-out;
 }
 
-/* Status badge animations */
 @keyframes pulse-dot {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.5; }

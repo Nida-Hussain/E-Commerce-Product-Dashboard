@@ -1,12 +1,12 @@
 # E-Commerce Product Dashboard (Admin Panel)
 
-A modern, full-stack e-commerce product management dashboard with a premium UI built with React, TypeScript, Tailwind CSS, and shadcn/ui.
+A modern, full-stack e-commerce product management dashboard with a premium UI built with React, Tailwind CSS, and shadcn/ui.
 
 ## Tech Stack
 
-**Frontend:** React 18 + Vite + TypeScript + Tailwind CSS + shadcn/ui + Recharts + TanStack Query + React Hook Form + Zod + dnd-kit + Sonner
+**Frontend:** React 18 + Vite + Tailwind CSS + shadcn/ui + Recharts + TanStack Query + React Hook Form + Zod + dnd-kit + Sonner
 
-**Backend:** Node.js + Express + TypeScript + MongoDB (Mongoose) + JWT + Multer + Cloudinary
+**Backend:** Node.js + Express + MongoDB (Mongoose) + JWT + Multer + Cloudinary
 
 ## Quick Start
 
@@ -54,7 +54,7 @@ CLIENT_URL=http://localhost:5173
 
 ```bash
 cd backend
-npx tsx src/seed.ts
+node src/seed.js
 ```
 
 This creates an admin user and 15 sample products:
@@ -95,7 +95,7 @@ Open [http://localhost:5173](http://localhost:5173)
 │       ├── middleware/    # Auth, upload, error handling
 │       ├── models/       # Mongoose models
 │       ├── routes/       # Express routes
-│       └── server.ts     # Entry point
+    │       └── server.js     # Entry point
 ├── frontend/
 │   └── src/
 │       ├── components/
