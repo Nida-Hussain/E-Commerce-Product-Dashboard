@@ -23,6 +23,9 @@ app.get("/api/health", (_req, res) => {
 
 app.use(errorHandler);
 
+// Vercel serverless export
+export default app;
+
 const start = async () => {
   await connectDB();
   app.listen(config.port, () => {
@@ -30,4 +33,7 @@ const start = async () => {
   });
 };
 
-start().catch(console.error);
+// Only start listening when run directly (not on Vercel)
+if (process.env.VERCEL !== "1") {
+  start().catch(console.error);
+}
