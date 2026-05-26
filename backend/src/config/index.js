@@ -11,5 +11,5 @@ export const config = {
     apiKey: process.env.CLOUDINARY_API_KEY || "",
     apiSecret: process.env.CLOUDINARY_API_SECRET || "",
   },
-  clientUrl: process.env.CLIENT_URL?.split(",") || ["http://localhost:5173", "https://e-commerce-product-dashboard-opal.vercel.app"],
+  clientUrl: process.env.CLIENT_URL?.split(",") || ["http://localhost:5173", "https://e-commerce-product-dashboard-opal.vercel.app", "https://ecommerce-dashboard-2026.netlify.app"],
 };

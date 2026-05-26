@@ -1,12 +1,21 @@
 import mongoose from "mongoose";
 import { config } from "./index.js";
 
+let cached = global._mongoose;
+
+if (!cached) {
+  cached = global._mongoose = { conn: null };
+}
+
 export const connectDB = async () => {
+  if (cached.conn) return cached.conn;
+
   try {
-    const conn = await mongoose.connect(config.mongodbUri);
-    console.log(`MongoDB Connected: ${conn.connection.host}`);
+    cached.conn = await mongoose.connect(config.mongodbUri);
+    console.log(`MongoDB Connected: ${cached.conn.connection.host}`);
+    return cached.conn;
   } catch (error) {
-    console.error(`Error: ${error}`);
-    process.exit(1);
+    console.error(`MongoDB connection error: ${error.message}`);
+    throw error;
   }
 };
